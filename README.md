@@ -114,7 +114,7 @@ pip install -r requirements.txt
 ### 4. Set your Gemini API key
 ```bash
 export GOOGLE_API_KEY="your_api_key_here"  # Linux/Mac
-set GOOGLE_API_KEY="your_api_key_here"     # Windows
+set GOOGLE_API_KEY=your_api_key_here   # Windows
 ```
 ### 5. Prepare dataset
 ```bash
