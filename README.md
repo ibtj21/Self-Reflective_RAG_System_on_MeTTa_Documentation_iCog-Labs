@@ -98,8 +98,8 @@ To design and implement a **modular RAG backend** that not only retrieves and ge
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/self-reflective-rag-metta.git
-cd self-reflective-rag-metta
+git clone https://github.com/ibtj21/Self-Reflective_RAG_System_on_MeTTa_Documentation_iCog-Labs.git
+cd Self-Reflective_RAG_System_on_MeTTa_Documentation_iCog-Labs
 ```
 ### 2. Create a virtual environment
 ```bash
